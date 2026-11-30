@@ -1,0 +1,44 @@
+{
+  "source_csv": "experiments/encounter_train_test/forecast_trajectories.csv",
+  "source_csv_sha256": "47e06a99cc4db88626075d56955488b4824a1f08dd9f52656255e683348d1b99",
+  "source_summary": "experiments/encounter_train_test/summary.json",
+  "source_summary_sha256": "0b4797859b10fdc1ab13015b76012b5887e0aea5c42173a2cd31191221fca50d",
+  "duration_seconds": 10,
+  "fps": 15,
+  "frame_timing_ms": [
+    70,
+    70,
+    60
+  ],
+  "size_pixels": [
+    1280,
+    720
+  ],
+  "combined_collision_distance_m": 10.0,
+  "encounters": [
+    {
+      "name": "SGP4",
+      "key": "sgp4_frozen_covariance",
+      "tca": 1.7354852744754994,
+      "miss": 107.79400904446493,
+      "collision": false
+    },
+    {
+      "name": "Ours",
+      "key": "corrected_projected",
+      "tca": -0.007622303756769143,
+      "miss": 4.629264016237438,
+      "collision": true
+    },
+    {
+      "name": "GPS reference",
+      "key": "reference",
+      "tca": 7.662454842453853e-08,
+      "miss": 0.28644037410989664,
+      "collision": true
+    }
+  ],
+  "geometry": "Cubic splines through saved GCRS positions. Each view subtracts its pair midpoint at each sample, preserving relative geometry, then applies the same fixed orthonormal rotation and perspective camera. All panels use the same spatial scale. Each method is synchronized to its own closest approach, and the physical interval [-0.9, 0] seconds is slowed and held at closest approach.",
+  "visual_style": "Beveled spacecraft meshes, metallic surface shading, projected soft shadows, extruded perspective stages, bloom trails, spatial contact rings and periodic camera dolly.",
+  "interpretation": "Collision means minimum center separation <= 10 m under the illustrative 5 m radius per object. This is a constructed time-shifted encounter, not an observed historical collision. Corrected mean geometry is not a 100% collision probability. Enlarged stylized satellite meshes are markers, not the collision test. No impact or post-impact dynamics are modeled."
+}

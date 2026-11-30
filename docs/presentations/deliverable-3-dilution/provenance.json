@@ -1,0 +1,36 @@
+{
+  "source": "docs/Collision_Avoidance_Simple_Guide.md, Section 7 illustrative example",
+  "source_sha256": "41ffd39ce91df794c20c994a91bb5bcaedb12cb7d41dc2229680c4bd6d4f4063",
+  "mean_m": [
+    50.0,
+    0
+  ],
+  "base_covariance_m2": [
+    [
+      2500.0,
+      0
+    ],
+    [
+      0,
+      2500.0
+    ]
+  ],
+  "collision_radius_m": 10.0,
+  "covariance_scale_range": [
+    0.02,
+    10.0
+  ],
+  "numerical_peak_k": 0.4898632257302197,
+  "numerical_peak_pc": 0.01471618566463599,
+  "peak_sigma_m": 34.99511486372847,
+  "duration_seconds": 12,
+  "fps": 20,
+  "size_pixels": [
+    1280,
+    720
+  ],
+  "pause_at_maximum_seconds": 1.5,
+  "computation": "Exact noncentral chi-square CDF for an isotropic 2D Gaussian, independently cross-checked against repository collision-disk quadrature.",
+  "display": "Fixed perspective and spatial scale. Surface height and brightness are proportional to fourth-root density for visibility; both mappings are fixed across frames. Contours are at one and two sigma. Cloud clips at the fixed viewport. Only k changes; mean and collision disk are fixed. Right-hand graph and marker use exact numerical Pc.",
+  "interpretation": "Illustrative probability-dilution demonstration from the guide, not an additional result on the Swarm encounter. Lower probability under increasing covariance does not establish a safer encounter."
+}

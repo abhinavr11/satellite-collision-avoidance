@@ -1,0 +1,12 @@
+{
+  "duration_seconds": 12,
+  "fps": 15,
+  "size_pixels": [
+    1600,
+    900
+  ],
+  "source": "maneuver-results.json",
+  "source_sha256": "06c60da59bd3eba668f71fd05ed25263c2e7ac03b78e4bbaaa284f0747de17bd",
+  "method": "Identical notebook-selected impulse retimed at four burn epochs. Differential two-body+J2 propagation supplies the maneuver displacement. The displayed baseline is a local linear encounter. All views share the same clock, physical scale and camera. Only the long along-track approach is compressed with 4.5*asinh(x/4.5) for framing. Readouts use the full uncompressed forecast geometry. Satellite mesh vertices fit within the assumed 5 m per-object radius. Plumes symbolize instantaneous impulses.",
+  "interpretation": "Same selected impulse retimed, not separately optimized at each epoch. Three mean paths clear the 10 m geometry criterion; only the earliest case reaches the original 1e-4 planning target. Maneuver response is differential two-body+J2 propagation around the saved corrected trajectory. Uncertainty and encounter plane are frozen. The one-second case is an added what-if, not one of the notebook's nine scan epochs."
+}

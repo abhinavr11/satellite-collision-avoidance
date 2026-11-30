@@ -1,0 +1,29 @@
+{
+  "source_repository": "https://github.com/abhinavr11/satellite-collision-avoidance",
+  "source_commit": "30c542b4454f0b22235c2ae95a183d2b1ccf7e73",
+  "source_csv_sha256": "47e06a99cc4db88626075d56955488b4824a1f08dd9f52656255e683348d1b99",
+  "duration_seconds": 10,
+  "fps": 15,
+  "projection": "Perspective camera views the actual three-dimensional GCRS prediction-minus-reference residual vectors at elapsed_seconds=0. Both reference-centered scenes share the same camera, scale and orientation. Camera orbit is periodic over 10 seconds. Numeric errors are full 3D Euclidean norms, unaffected by camera angle.",
+  "at_crossing": {
+    "Swarm A": {
+      "original_error_m": 312.01661117279974,
+      "corrected_error_m": 3.4245448083669223
+    },
+    "Swarm C": {
+      "original_error_m": 336.6417864988508,
+      "corrected_error_m": 2.0711198112423648
+    }
+  },
+  "size_pixels": [
+    1280,
+    720
+  ],
+  "frame_timing_ms": [
+    70,
+    70,
+    60
+  ],
+  "animation": "Graphical interpolation between saved predictions, not satellite motion or an avoidance maneuver. Satellite models are stylized and enlarged for visibility; their geometry is not a Swarm model.",
+  "generator": "generate_3d.py"
+}
